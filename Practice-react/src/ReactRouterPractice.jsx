@@ -72,7 +72,7 @@
 
 
 
-        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput,Account,correctEmail,correctPassword}) {
+        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput,Account,correctEmail,correctPassword,submitted}) {
               const navigate = useNavigate()
                  function HandleLogin(){
                 if(Account.Email === loginInput && Account.password.toString() === passwordInput ){
@@ -102,7 +102,7 @@
                 placeholder="Password"
                 className="w-full border p-3 rounded-lg mb-5 outline-blue-500"
                 />
-                {submitted ? (<p>Wrong password</p>) : <p></p>}
+                {submitted && (Account.password === ""?(<p>Enter Password</p>) : (<p>incorrect</p>) ) }
 
                 <button
                 onClick={HandleLogin}
