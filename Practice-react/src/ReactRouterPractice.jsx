@@ -1,5 +1,5 @@
         import { use, useState } from "react";
-    import { BrowserRouter, Route, Routes, Link, NavLink,useNavigate, useNavigate } from "react-router-dom";
+    import { BrowserRouter, Route, Routes, Link, NavLink,useNavigate } from "react-router-dom";
 
         function HomePage() {
         return (
@@ -72,7 +72,8 @@
 
 
 
-        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput}) {
+        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput,HandleLogin}) {
+              const navigate = useNavigate()
         return (
             <div className="min-h-screen bg-gray-100 flex items-center justify-center">
             <div className="bg-white p-8 rounded-2xl shadow-lg w-80">
@@ -94,7 +95,9 @@
                 className="w-full border p-3 rounded-lg mb-5 outline-blue-500"
                 />
 
-                <button className="w-full bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700">
+                <button
+                onClick={HandleLogin}
+                className="w-full bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700">
                 Login
                 </button>
                 <NavLink to ="/LoginPage">Login</NavLink>
@@ -146,14 +149,14 @@
 
             const [loginInput,setloginInput] = useState("");
             const [passwordInput, setpasswordInput] = useState();
-            const navigate = useNavigate()
+          
 
             const Account = {
                 Email : "Aaronguillermo@gmail.com",
                 password : 12345
             };
 
-            function HandleLogin(e){
+            function HandleLogin(){
                 if(Account.Email === loginInput){
                     navigate(<Dashboard/>)
                 }
@@ -168,6 +171,7 @@
                 passwordInput = {passwordInput}
                 setloginInput = {setloginInput}
                 setpasswordInput = {setpasswordInput}
+                HandleLogin = {HandleLogin}
                 />}></Route>
                 <Route path="/RegisterPage" element = {<RegisterPage/>}></Route>
                 <Route path="/Dashboard" element ={<Dashboard/>}></Route>
