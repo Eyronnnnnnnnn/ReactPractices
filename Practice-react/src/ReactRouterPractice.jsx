@@ -76,6 +76,7 @@
               const navigate = useNavigate()
                  function HandleLogin(){
                 if(Account.Email === loginInput && Account.password.toString() === passwordInput ){
+                    setSubmitted(true);
                     navigate("/Dashboard")
                 }
             }
@@ -92,7 +93,7 @@
                 className="w-full border p-3 rounded-lg mb-4 outline-blue-500"
                 
                 />
-                {correctEmail ? (<p>correct</p>) : <p>wrong</p>}
+                {correctEmail ? (<p>correct</p>) : <p>input email</p>}
 
                 <input
                 value={passwordInput}
@@ -101,6 +102,7 @@
                 placeholder="Password"
                 className="w-full border p-3 rounded-lg mb-5 outline-blue-500"
                 />
+                {submitted ? (<p>Wrong password</p>) : <p></p>}
 
                 <button
                 onClick={HandleLogin}
@@ -156,6 +158,7 @@
 
             const [loginInput,setloginInput] = useState("");
             const [passwordInput, setpasswordInput] = useState("");
+            const [submitted ,setSubmitted] = useState(false)
           
 
             const Account = {
@@ -163,7 +166,7 @@
                 password : 12345
             };
   
-          const  correctEmail = Account.Email
+          const  correctEmail = loginInput === Account.Email
           const correctPassword = Account.password
          
 
@@ -180,6 +183,8 @@
                 Account ={Account}
                 correctPassword = {correctPassword}
                 correctEmail = {correctEmail}
+                setSubmitted = {setSubmitted}
+                submitted = {submitted}
                
                 />}></Route>
                 <Route path="/RegisterPage" element = {<RegisterPage/>}></Route>
