@@ -72,26 +72,27 @@
 
 
 
-        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput,Account}) {
+        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput,Account,correctEmail,correctPassword}) {
               const navigate = useNavigate()
-
                  function HandleLogin(){
-                if(Account.Email === loginInput){
-                    navigate(<Dashboard/>)
+                if(Account.Email === loginInput && Account.password.toString() === passwordInput ){
+                    navigate("/Dashboard")
                 }
             }
         return (
             <div className="min-h-screen bg-gray-100 flex items-center justify-center">
             <div className="bg-white p-8 rounded-2xl shadow-lg w-80">
                 <h1 className="text-3xl font-bold text-center mb-6">Login</h1>
-
+              
                 <input
                 value={loginInput}
                 onChange={(e)=> setloginInput(e.target.value)}
                 type="email"
                 placeholder="Email"
                 className="w-full border p-3 rounded-lg mb-4 outline-blue-500"
+                
                 />
+                {correctEmail ? (<p>correct</p>) : <p>wrong</p>}
 
                 <input
                 value={passwordInput}
@@ -154,14 +155,16 @@
         export default function ReactRouterPractice() {
 
             const [loginInput,setloginInput] = useState("");
-            const [passwordInput, setpasswordInput] = useState();
+            const [passwordInput, setpasswordInput] = useState("");
           
 
             const Account = {
                 Email : "Aaronguillermo@gmail.com",
                 password : 12345
             };
-
+  
+          const  correctEmail = Account.Email
+          const correctPassword = Account.password
          
 
         return (
@@ -175,6 +178,8 @@
                 setloginInput = {setloginInput}
                 setpasswordInput = {setpasswordInput}
                 Account ={Account}
+                correctPassword = {correctPassword}
+                correctEmail = {correctEmail}
                
                 />}></Route>
                 <Route path="/RegisterPage" element = {<RegisterPage/>}></Route>
