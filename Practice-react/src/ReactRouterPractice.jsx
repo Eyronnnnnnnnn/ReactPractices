@@ -72,8 +72,14 @@
 
 
 
-        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput,HandleLogin}) {
+        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput}) {
               const navigate = useNavigate()
+
+                 function HandleLogin(){
+                if(Account.Email === loginInput){
+                    navigate(<Dashboard/>)
+                }
+            }
         return (
             <div className="min-h-screen bg-gray-100 flex items-center justify-center">
             <div className="bg-white p-8 rounded-2xl shadow-lg w-80">
@@ -156,13 +162,10 @@
                 password : 12345
             };
 
-            function HandleLogin(){
-                if(Account.Email === loginInput){
-                    navigate(<Dashboard/>)
-                }
-            }
+         
 
         return (
+
             <BrowserRouter>
             <Routes>
                 <Route path="/" element = {<HomePage/>}></Route>
@@ -171,13 +174,12 @@
                 passwordInput = {passwordInput}
                 setloginInput = {setloginInput}
                 setpasswordInput = {setpasswordInput}
-                HandleLogin = {HandleLogin}
+               
                 />}></Route>
                 <Route path="/RegisterPage" element = {<RegisterPage/>}></Route>
                 <Route path="/Dashboard" element ={<Dashboard/>}></Route>
-
-            
             </Routes>
             </BrowserRouter>
+
         );
         }
