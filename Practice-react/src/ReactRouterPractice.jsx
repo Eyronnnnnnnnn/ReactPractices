@@ -72,7 +72,7 @@
 
 
 
-        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput}) {
+        function LoginPage({loginInput,passwordInput,setloginInput,setpasswordInput,Account}) {
               const navigate = useNavigate()
 
                  function HandleLogin(){
@@ -174,6 +174,7 @@
                 passwordInput = {passwordInput}
                 setloginInput = {setloginInput}
                 setpasswordInput = {setpasswordInput}
+                Account ={Account}
                
                 />}></Route>
                 <Route path="/RegisterPage" element = {<RegisterPage/>}></Route>
