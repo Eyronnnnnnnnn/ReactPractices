@@ -108,7 +108,7 @@
                 onClick={HandleLogin}
                 className="w-full bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700">
                 Login
-                </button>
+                </button>   
                 <NavLink to ="/LoginPage">Login</NavLink>
                 <NavLink to = "/">back</NavLink>
             </div>

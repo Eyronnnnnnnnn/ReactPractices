@@ -39,6 +39,7 @@ import UseDebouncePracticev2 from './useDebouncePracticev2.jsx'
 import ReactMemoPracV2 from './ReactMemoPracV2.jsx'
 import ReactRouter from './ReactRouter.jsx'
 import ReactRouterPractice from './ReactRouterPractice.jsx'
+import ReactRouterpracv2 from './reactRouterpracv2.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -79,7 +80,8 @@ createRoot(document.getElementById('root')).render(
     {/* <UseDebouncePracticev2/> */}
     {/* <ReactMemoPracV2 /> */}
     {/* <ReactRouter/> */}
-    <ReactRouterPractice/>
+    {/* <ReactRouterPractice/> */}
+    <ReactRouterpracv2/>
   </StrictMode>
 )
 
