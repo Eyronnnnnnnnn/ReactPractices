@@ -62,9 +62,9 @@
               const navigate = useNavigate()
                  function HandleLogin(){
                 if(Account.Email === loginInput && Account.password.toString() === passwordInput ){
-                    setSubmitted(true);
                     navigate("/Dashboard")
                 }
+                 setSubmitted(true);
             }
         return (
             <div className="min-h-screen bg-gray-100 flex items-center justify-center">
