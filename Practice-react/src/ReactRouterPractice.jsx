@@ -62,9 +62,10 @@
               const navigate = useNavigate()
                  function HandleLogin(){
                 if(Account.Email === loginInput && Account.password.toString() === passwordInput ){
+                    alert("Welcome")
                     navigate("/Dashboard")
                 }else{
-                    alert("Login")
+                    alert("Wrong Password")
                  setSubmitted(true);
                 }
                 
