@@ -63,8 +63,11 @@
                  function HandleLogin(){
                 if(Account.Email === loginInput && Account.password.toString() === passwordInput ){
                     navigate("/Dashboard")
-                }
+                }else{
+                    alert("Login")
                  setSubmitted(true);
+                }
+                
             }
         return (
             <div className="min-h-screen bg-gray-100 flex items-center justify-center">
@@ -80,6 +83,7 @@
                 
                 />
                 {correctEmail ? (<p>correct</p>) : <p>input email</p>}
+               
 
                 <input
                 value={passwordInput}
@@ -159,14 +163,14 @@
         return (
 
             <BrowserRouter>
-            <Routes>
-                <Route path="/" element = {<HomePage/>}></Route>
+            <Routes> 
+                <Route path= "/" element = {<HomePage/>}></Route>
                 <Route path = "/LoginPage" element = {<LoginPage
                 loginInput = {loginInput}
                 passwordInput = {passwordInput}
                 setloginInput = {setloginInput}
                 setpasswordInput = {setpasswordInput}
-                Account ={Account}
+                Account = {Account}
                 correctPassword = {correctPassword}
                 correctEmail = {correctEmail}
                 setSubmitted = {setSubmitted}
