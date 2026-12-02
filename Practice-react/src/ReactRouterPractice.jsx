@@ -88,7 +88,7 @@
                 placeholder="Password"
                 className="w-full border p-3 rounded-lg mb-5 outline-blue-500"
                 />
-                {submitted && (passwordInput === ""?(<p>Enter Password</p>) : (<p>incorrect</p>) ) }
+                {submitted && (passwordInput === ""?(<p>Enter Password</p>) : (<p></p>) ) }
 
                 <button
                 onClick={HandleLogin}
