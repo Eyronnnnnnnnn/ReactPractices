@@ -80,8 +80,8 @@ createRoot(document.getElementById('root')).render(
     {/* <UseDebouncePracticev2/> */}
     {/* <ReactMemoPracV2 /> */}
     {/* <ReactRouter/> */}
-    {/* <ReactRouterPractice/> */}
-    <ReactRouterpracv2/>
+    <ReactRouterPractice/>
+    {/* <ReactRouterpracv2/> */}
   </StrictMode>
 )
 
