@@ -6,6 +6,10 @@ export default function Main(){
     return(
         <BrowserRouter>
          <Dashboard/>
+
+         <Routes>
+            <Route path="/" element = { <Dashboard/>}> </Route>
+         </Routes>
         </BrowserRouter>
     )
 }
