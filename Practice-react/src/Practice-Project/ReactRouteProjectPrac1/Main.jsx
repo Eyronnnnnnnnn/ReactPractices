@@ -6,11 +6,12 @@ export default function Main(){
 
     return(
         <BrowserRouter>
-         <Dashboard/>
+       
 
          <Routes>
-            <Route path="/" element = { <Dashboard/>}> </Route>
-            <Route path = ".LoginPage" element = {<LoginPage/>}></Route>
+          
+            <Route path="/" element = { <LoginPage/>}> </Route>
+         
          </Routes>
         </BrowserRouter>
     )
