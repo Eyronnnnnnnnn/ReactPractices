@@ -1,5 +1,6 @@
 import { BrowserRouter,Routes,Route } from "react-router-dom"
 import Dashboard from "./DashboardPage"
+import LoginPage from "./LoginPage"
 export default function Main(){
 
 
@@ -9,6 +10,7 @@ export default function Main(){
 
          <Routes>
             <Route path="/" element = { <Dashboard/>}> </Route>
+            <Route path = ".LoginPage" element = {<LoginPage/>}></Route>
          </Routes>
         </BrowserRouter>
     )
