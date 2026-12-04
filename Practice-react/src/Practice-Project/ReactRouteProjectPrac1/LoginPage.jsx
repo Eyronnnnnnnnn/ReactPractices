@@ -1,5 +1,9 @@
-
+import { NavLink,useNavigate } from "react-router-dom"
 export default function LoginPage(){
+    const navigate = useNavigate()
+    function HandleClick(){
+        navigate("/Dashboard")
+    }
     return(
         <div className="bg-gray-700/80 h-screen w-screen flex justify-center items-center">
             
@@ -44,7 +48,9 @@ export default function LoginPage(){
 
                 {/* Login Button */}
                 <div className="flex justify-center items-center py-6">
-                    <button className="bg-gray-800 text-white font-semibold w-80 py-3 rounded-lg hover:bg-gray-900 transition">
+                    <button
+                    onClick={HandleClick}
+                    className="bg-gray-800 text-white font-semibold w-80 py-3 rounded-lg hover:bg-gray-900 transition">
                         LOGIN
                     </button>
                 </div>
