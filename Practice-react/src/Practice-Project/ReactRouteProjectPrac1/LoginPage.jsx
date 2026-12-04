@@ -1,5 +1,5 @@
 import { NavLink,useNavigate } from "react-router-dom"
-export default function LoginPage(){
+export default function LoginPage({studentId,setStudentId}){
     const navigate = useNavigate()
     function HandleClick(){
         navigate("/Dashboard")
@@ -24,6 +24,8 @@ export default function LoginPage(){
                         </label>
 
                         <input
+                        value={studentId}
+                        onChange={(e)=>setStudentId(e.target.value)}
                             type="text"
                             placeholder="Enter your Student ID"
                             className="w-full px-4 py-3 rounded-lg border border-gray-300 outline-none focus:ring-2 focus:ring-gray-800"

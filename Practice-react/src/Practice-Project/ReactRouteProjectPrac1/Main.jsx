@@ -7,7 +7,7 @@ export default function Main(){
      useId : 1 , Email :"Aaronguillermo" ,Password : 12345,   
     }]
 
-    const [emailInput,setEmailInput] = useState("");
+    const [studentId,setStudentId] = useState("");
      const [passwordInput,setPasswordInput] = useState("");
 
     return(
@@ -17,8 +17,8 @@ export default function Main(){
          <Routes>
           
             <Route path="/" element = { <LoginPage
-            emailInput ={emailInput}
-            setEmailInput = {setEmailInput}
+            studentId ={studentId}
+            setStudentId = {setStudentId}
             />}> </Route>
             <Route path="/Dashboard" element = {<Dashboard/>}></Route>
          
