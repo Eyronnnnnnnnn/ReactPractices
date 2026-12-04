@@ -1,4 +1,5 @@
-import { BrowserRouter,Routes,Route } from "react-router-dom"
+import { BrowserRouter,Routes,Route} from "react-router-dom"
+import { useState } from "react"
 import Dashboard from "./DashboardPage"
 import LoginPage from "./LoginPage"
 export default function Main(){
@@ -8,7 +9,7 @@ export default function Main(){
     }]
 
     const [studentId,setStudentId] = useState("");
-     const [passwordInput,setPasswordInput] = useState("");
+    const [passwordInput,setPasswordInput] = useState("");
 
     return(
         <BrowserRouter>
@@ -19,6 +20,10 @@ export default function Main(){
             <Route path="/" element = { <LoginPage
             studentId ={studentId}
             setStudentId = {setStudentId}
+            passwordInput = {passwordInput}
+            setPasswordInput = {setPasswordInput}
+            Account={Account}
+
             />}> </Route>
             <Route path="/Dashboard" element = {<Dashboard/>}></Route>
          
