@@ -3,11 +3,15 @@ import { NavLink,useNavigate } from "react-router-dom"
 export default function LoginPage({studentId,setStudentId,passwordInput,setPasswordInput,Account}){
     const navigate = useNavigate()
     function HandleClick(){
-        if(Account.email === studentId && Account.Password === passwordInput ){
+        if(Account[0].Email === studentId && Account[0].Password === passwordInput ){
         navigate("/Dashboard")
         }else{
             alert("Wrong Credentials")
         }
+        console.log(Account)
+          console.log(Account.email)
+            console.log(typeof passwordInput)
+
         
     }
     return(
@@ -48,7 +52,7 @@ export default function LoginPage({studentId,setStudentId,passwordInput,setPassw
 
                         <input
                         value={passwordInput}
-                        onChange={(e)=>passwordInput(e.target.value)}
+                        onChange={(e)=>setPasswordInput(e.target.value)}
                             type="password"
                             placeholder="Enter your password"
                             className="w-full px-4 py-3 rounded-lg border border-gray-300 outline-none focus:ring-2 focus:ring-gray-800"
