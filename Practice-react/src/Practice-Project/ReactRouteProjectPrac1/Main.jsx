@@ -2,6 +2,7 @@ import { BrowserRouter,Routes,Route} from "react-router-dom"
 import { useState } from "react"
 import Dashboard from "./DashboardPage"
 import LoginPage from "./LoginPage"
+import RegisterPage from "./RegisterPage"
 export default function Main(){
 
     const Account = [{
@@ -26,6 +27,7 @@ export default function Main(){
 
             />}> </Route>
             <Route path="/Dashboard" element = {<Dashboard/>}></Route>
+            <Route path="/RegisterPage" element = {<RegisterPage/>}></Route>
          
          </Routes>
         </BrowserRouter>

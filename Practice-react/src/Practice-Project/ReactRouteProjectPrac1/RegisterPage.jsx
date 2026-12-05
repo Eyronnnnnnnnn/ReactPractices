@@ -2,9 +2,7 @@ import { NavLink,useNavigate } from "react-router-dom"
       
 export default function RegisterPage(){
 
-        
-    }
-    return(
+         return(
         <div className="bg-gray-700/80 h-screen w-screen flex justify-center items-center">
             
             <div className="bg-white w-96 h-auto rounded-2xl shadow-2xl overflow-hidden">
@@ -12,7 +10,7 @@ export default function RegisterPage(){
                 {/* Header of the login */}
                 <div className="flex justify-center items-center h-24">
                     <div className="text-2xl font-bold text-gray-800">
-                        <h1>LOGIN TO MMSU</h1>
+                        <h1>REGISTER TO MMSU</h1>
                     </div>
                 </div>
 
@@ -48,17 +46,33 @@ export default function RegisterPage(){
                         />
                     </div>
                 </div>
+                        <div className=" w-full py-5 flex justify-center">
+                    <div className="w-80">
+                        <label className="block text-sm font-semibold text-gray-800 mb-2">
+                            Student Password
+                        </label>
+
+                        <input
+                       
+                            type="password"
+                            placeholder="Confirm Password"
+                            className="w-full px-4 py-3 rounded-lg border border-gray-300 outline-none focus:ring-2 focus:ring-gray-800"
+                        />
+                    </div>
+                </div>
 
                 {/* Login Button */}
                 <div className="flex justify-center items-center py-6">
                     <button
                    
                     className="bg-gray-800 text-white font-semibold w-80 py-3 rounded-lg hover:bg-gray-900 transition">
-                        LOGIN
+                       Register
                     </button>
                 </div>
 
             </div>
         </div>
     )
-}
+    }
+   
+
