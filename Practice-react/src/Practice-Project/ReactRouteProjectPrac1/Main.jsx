@@ -26,7 +26,7 @@ export default function Main(){
             Password : newPassword
         }
 
-       setAccount(...Account,[newAccountList])
+       setAccount([...Account,newAccountList])
     }
 
     return(
