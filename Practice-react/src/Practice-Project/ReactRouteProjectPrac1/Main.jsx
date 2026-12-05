@@ -5,12 +5,19 @@ import LoginPage from "./LoginPage"
 import RegisterPage from "./RegisterPage"
 export default function Main(){
 
-    const Account = [{
+    const [Account,setAccount] = [{
      useId : 1 , Email :"Aaronguillermo" ,Password : 12345   
     }]
 
     const [studentId,setStudentId] = useState("");
     const [passwordInput,setPasswordInput] = useState("");
+
+    const [newStudentId ,setNewStudentId] = useState("");
+    const [newPassword , setNewPassword] = useState("");
+
+    const AddAccount = ()=>{
+       setAccount
+    }
 
     return(
         <BrowserRouter>
@@ -27,7 +34,12 @@ export default function Main(){
 
             />}> </Route>
             <Route path="/Dashboard" element = {<Dashboard/>}></Route>
-            <Route path="/RegisterPage" element = {<RegisterPage/>}></Route>
+            <Route path="/RegisterPage" element = {<RegisterPage
+            setNewStudentId = {setNewStudentId}
+            newStudentId={newStudentId}
+            newPassword = {newEmail}
+            setNewPassword = {setNewPassword}
+            />}></Route>
          
          </Routes>
         </BrowserRouter>
