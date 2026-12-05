@@ -5,9 +5,11 @@ import LoginPage from "./LoginPage"
 import RegisterPage from "./RegisterPage"
 export default function Main(){
 
-    const [Account,setAccount] = [{
+    const [Account,setAccount] =useState( [{
      useId : 1 , Email :"Aaronguillermo" ,Password : 12345   
-    }]
+    }])
+    
+   
     const newId = 2
 
     const [studentId,setStudentId] = useState("");
@@ -18,13 +20,13 @@ export default function Main(){
 
     const AddAccount = ()=>{
 
-        const newAccountList =()=>{
+        const newAccountList ={
             UserId : newId ,
             Email : newStudentId,
             Password : newPassword
         }
 
-       setAccount(...Account)
+       setAccount(...Account,[newAccountList])
     }
 
     return(
