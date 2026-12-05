@@ -10,7 +10,7 @@ export default function Main(){
     }])
     
    
-    const newId = 2
+    const [newId ,setnewId] = useState(2)
 
     const [studentId,setStudentId] = useState("");
     const [passwordInput,setPasswordInput] = useState("");
@@ -27,6 +27,7 @@ export default function Main(){
         }
 
        setAccount([...Account,newAccountList])
+      setnewId(newId => newId + 1)
     }
 
     return(
