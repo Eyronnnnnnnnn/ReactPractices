@@ -1,7 +1,7 @@
 import { NavLink,useNavigate } from "react-router-dom"
       
-export default function RegisterPage({newStudentId,newPassword,setNewStudentId,setNewPassword}){
-
+export default function RegisterPage({newStudentId,newPassword,setNewStudentId,setNewPassword,AddAccount}){
+       const navigate = useNavigate()
          return(
         <div className="bg-gray-700/80 h-screen w-screen flex justify-center items-center">
             
@@ -65,7 +65,10 @@ export default function RegisterPage({newStudentId,newPassword,setNewStudentId,s
                 {/* Login Button */}
                 <div className="flex justify-center items-center py-6">
                     <button
-                   
+                   onClick={()=>{
+                    AddAccount
+                    navigate(".LoginPage")
+                   }}
                     className="bg-gray-800 text-white font-semibold w-80 py-3 rounded-lg hover:bg-gray-900 transition">
                        Register
                     </button>

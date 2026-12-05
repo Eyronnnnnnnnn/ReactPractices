@@ -48,8 +48,9 @@ export default function Main(){
             <Route path="/RegisterPage" element = {<RegisterPage
             setNewStudentId = {setNewStudentId}
             newStudentId={newStudentId}
-            newPassword = {newEmail}
+            newPassword = {newPassword}
             setNewPassword = {setNewPassword}
+            AddAccount = {AddAccount}
             />}></Route>
          
          </Routes>
