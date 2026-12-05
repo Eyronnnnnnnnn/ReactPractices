@@ -67,7 +67,7 @@ export default function RegisterPage({newStudentId,newPassword,setNewStudentId,s
                     <button
                    onClick={()=>{
                     AddAccount()
-                    navigate("/LoginPage")
+                    navigate("/")
                    }}
                     className="bg-gray-800 text-white font-semibold w-80 py-3 rounded-lg hover:bg-gray-900 transition">
                        Register

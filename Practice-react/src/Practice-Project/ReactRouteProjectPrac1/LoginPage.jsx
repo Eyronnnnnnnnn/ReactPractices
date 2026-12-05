@@ -68,6 +68,7 @@ export default function LoginPage({studentId,setStudentId,passwordInput,setPassw
                         LOGIN
                     </button>
                 </div>
+                <NavLink to= "/Register">Register</NavLink>
 
             </div>
         </div>
