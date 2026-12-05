@@ -8,6 +8,7 @@ export default function Main(){
     const [Account,setAccount] = [{
      useId : 1 , Email :"Aaronguillermo" ,Password : 12345   
     }]
+    const newId = 2
 
     const [studentId,setStudentId] = useState("");
     const [passwordInput,setPasswordInput] = useState("");
@@ -16,7 +17,14 @@ export default function Main(){
     const [newPassword , setNewPassword] = useState("");
 
     const AddAccount = ()=>{
-       setAccount
+
+        const newAccountList =()=>{
+            UserId : newId ,
+            Email : newStudentId,
+            Password : newPassword
+        }
+
+       setAccount(...Account)
     }
 
     return(
