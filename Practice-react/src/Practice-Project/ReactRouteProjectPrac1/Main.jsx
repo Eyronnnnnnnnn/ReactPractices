@@ -5,7 +5,7 @@ import LoginPage from "./LoginPage"
 export default function Main(){
 
     const Account = [{
-     useId : 1 , Email :"Aaronguillermo" ,Password : 12345,   
+     useId : 1 , Email :"Aaronguillermo" ,Password : 12345   
     }]
 
     const [studentId,setStudentId] = useState("");

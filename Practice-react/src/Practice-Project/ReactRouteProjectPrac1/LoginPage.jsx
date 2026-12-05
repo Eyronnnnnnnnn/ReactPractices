@@ -3,7 +3,7 @@ import { NavLink,useNavigate } from "react-router-dom"
 export default function LoginPage({studentId,setStudentId,passwordInput,setPasswordInput,Account}){
     const navigate = useNavigate()
     function HandleClick(){
-        if(Account[0].Email === studentId && Account[0].Password === passwordInput ){
+        if(Account[0].Email === studentId && Account[0].Password === passwordInput.toString() ){
         navigate("/Dashboard")
         }else{
             alert("Wrong Credentials")
