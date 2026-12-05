@@ -66,8 +66,8 @@ export default function RegisterPage({newStudentId,newPassword,setNewStudentId,s
                 <div className="flex justify-center items-center py-6">
                     <button
                    onClick={()=>{
-                    AddAccount
-                    navigate(".LoginPage")
+                    AddAccount()
+                    navigate("/LoginPage")
                    }}
                     className="bg-gray-800 text-white font-semibold w-80 py-3 rounded-lg hover:bg-gray-900 transition">
                        Register
