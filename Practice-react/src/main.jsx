@@ -41,6 +41,7 @@ import ReactRouter from './ReactRouter.jsx'
 import ReactRouterPractice from './ReactRouterPractice.jsx'
 import ReactRouterpracv2 from './reactRouterpracv2.jsx'
 import Main from './Practice-Project/ReactRouteProjectPrac1/Main.jsx'
+import Main2 from './Practice-Project/ReactRouteProjectPrac2/Main.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -83,7 +84,8 @@ createRoot(document.getElementById('root')).render(
     {/* <ReactRouter/> */}
     {/* <ReactRouterPractice/> */}
     {/* <ReactRouterpracv2/> */}
-    <Main/>
+    {/* <Main/> */}
+    <Main2/>
   </StrictMode>
 )
 
