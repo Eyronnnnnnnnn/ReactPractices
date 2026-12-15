@@ -1,5 +1,5 @@
 import { BrowserRouter,Route,Routes } from "react-router-dom"
-import Login from "../ReactRouteProjectPrac2/LoginPage"
+import Login from "../ReactRouteProjectPrac2/Login"
 export default function Main(){
     return(
         <BrowserRouter>
