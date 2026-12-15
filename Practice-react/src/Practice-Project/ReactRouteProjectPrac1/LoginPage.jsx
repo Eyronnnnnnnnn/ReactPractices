@@ -5,7 +5,7 @@ export default function LoginPage({studentId,setStudentId,passwordInput,setPassw
     function HandleClick(){
         // Account.Email.some === studentId && Account[0].Password === passwordInput.toString() 
         if(Account.some((user)=>(
-            user.Email === studentId && user.Password === passwordInput.toString();
+            user.Email === studentId && user.Password === passwordInput.toString()
         ))){
         navigate("/Dashboard")
         }else{
