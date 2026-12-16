@@ -1,4 +1,4 @@
-
+import { NavLink } from "react-router-dom"
 export default function RegisterPage(){
     return(
         <div className="bg-gradient-to-br from-gray-900 via-slate-800 to-gray-700 w-screen min-h-screen flex justify-center items-center p-4">
@@ -58,9 +58,10 @@ export default function RegisterPage(){
                 {/* Footer */}
                 <p className="text-center text-sm text-gray-500 mt-7">
                    Already have an Account?
-                    <span className="text-blue-600 font-semibold ml-1 cursor-pointer hover:underline">
-                        Sign in
-                    </span>
+                   
+                    <NavLink
+                    className="text-blue-600 font-semibold ml-1 cursor-pointer hover:underline"
+                    to = "/">Sign un</NavLink>
                 </p>
 
             </div>
