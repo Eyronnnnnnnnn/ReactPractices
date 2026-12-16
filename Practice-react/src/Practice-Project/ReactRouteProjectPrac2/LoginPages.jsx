@@ -1,4 +1,4 @@
-
+import { NavLink } from "react-router-dom"
 export default function LoginPages({account}){
     return(
         <div className="bg-gradient-to-br from-gray-900 via-slate-800 to-gray-700 w-screen min-h-screen flex justify-center items-center p-4">
