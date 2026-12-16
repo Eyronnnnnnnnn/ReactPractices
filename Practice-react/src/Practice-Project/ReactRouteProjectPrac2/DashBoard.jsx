@@ -1,7 +1,7 @@
 export default function DashBoard(){
     return(
         <div>
-            Hello World
+            wellcome to dashboard
         </div>
     )
 }
