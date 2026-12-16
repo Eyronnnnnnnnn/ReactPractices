@@ -61,7 +61,7 @@ export default function RegisterPage(){
                    
                     <NavLink
                     className="text-blue-600 font-semibold ml-1 cursor-pointer hover:underline"
-                    to = "/">Sign un</NavLink>
+                    to = "/">Sign in</NavLink>
                 </p>
 
             </div>
