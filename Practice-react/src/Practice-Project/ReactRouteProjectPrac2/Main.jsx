@@ -1,10 +1,10 @@
 import { BrowserRouter,Route,Routes } from "react-router-dom"
-import Login from "../ReactRouteProjectPrac2/Login"
+import LoginPages from "./LoginPages"
 export default function Main(){
     return(
         <BrowserRouter>
         <Routes>
-            <Route path="/" element ={<Login/>}></Route>
+            <Route path="/" element ={<LoginPages/>}></Route>
         </Routes>
         </BrowserRouter>
     )
